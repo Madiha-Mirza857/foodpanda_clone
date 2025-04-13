@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodPanda</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"  />
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img class="logoImg"src="images/logo.png" alt="logo" >
+        </div>
+        <div class="d-flex justify-content-between  "style=" width:400px;margin-right: 10%;">
+            <div class="user" style="margin-top:2%;">
+          
+                <label for="user"><i class="fa-solid fa-user"></i></label>
+                <h6><span id="displayUsername"></span></h6>
+              </div>
+            <div class="lang" >
+                <i class="fa-solid fa-earth-americas"></i>
+                <p style="color:#171f26;font-size: 14px;">EN</p>
+            <select id="selectLang">
+            </select> 
+            </div>
+            
+            <i style=" margin-top: 3%;"  class="fa-solid fa-bag-shopping"></i>
+            <button onclick="handleLogout()" class="btnSignUp"style="margin-top:2%;">
+                Logout
+              </button>
+              
+        </div>
+    
+      
+    </div>
+   </header>
+   <div class="hero">
+    <div class="heroText">
+        <div class="text">
+            <h1 style="font-size: 32px;color:#333333">Enjoy discounts on your first</h1>
+            <h1 style="font-size: 32px;color:#333333">order</h1> 
+        </div>
+        
+         <div class="searchSec">
+            <div class="outline" style="border: #adb5bd 1px solid;display: flex;justify-content: space-around;border-radius: 8px;height: 50px;width:480px;">
+                <input class="search" type="text" placeholder="Enter your street or postal code">
+            <button style="background-color: #ffffff;border:none"><span><i  style="width:24px;height:24px;color:#E21b70 ;font-weight: 900;"class="fa-solid fa-location-crosshairs"></i></span><span style="color:#39434d;width:70px;height:22px;font-size: 14px;font-weight: 600;">Locate me</span></button>
+            </div>
+            <button class="btnFood">Find food</button>
+         </div>
+   </div>
+   <div class="heroImage">
+    <img  id="hero_sec_img"src="images/heroImage.png">
+   </div>
+</div>
+<div class="heading">
+    <h2 style="font-size: 32px;color:#000000">You prepare the food, we handle the rest</h2>
+</div>
+<div class="cheif">
+    <img style="height: 100%;width: 100%;object-fit: cover;"src="images/home-vendor-pk.webp">
+</div>
+<div class="textBox">
+    <div class="textContent">
+        <p style="font-size: 18px;font-weight: 700;">List your restaurant or shop on foodpanda</p>
+     
+        <p>Would you like millions of new customers to enjoy your amazing food and groceries? So would we!</p>
+        
+        <p>It's simple: we list your menu and product lists online, help you process orders, pick them up, and deliver them to hungry pandas – in a heartbeat!</p>
+        
+        <p> Interested? Let's start our partnership today!</p>
+        <button  style="margin-top:2%;"class="btnFood">Get started</button>
+    </div>
+    <div class="citiHeading">
+        <p style="font-size: 32px;color:#000000;font-weight: 700;padding-top: 10%;">Find us in these cities and many more!</p>
+    </div>
+</div>
+<br/>
+<div class="CityContainer">
+    <div class="city">
+        <img  class="cityImg"src="images/islamabad.png">
+       <div class="cityName"><span>Islamabad</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/karachi.png">
+       <div class="cityName"><span>karachi</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/lahore.png">
+       <div class="cityName"><span>Lahore</span></div> 
+    </div>
+
+    <div class="city">
+        <img  class="cityImg"src="images/faisalabad.png">
+       <div class="cityName"><span>Faisalabad</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/rawalpindi.png">
+       <div class="cityName"><span>Rawalpindi</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/Abbotabad.png">
+       <div class="cityName"><span>Abbotabad</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/bahawalpur.png">
+       <div class="cityName"><span>Bahawalpur</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/DeraGhaziKhan.png">
+       <div class="cityName"><span>DGK</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/gujrawala.png">
+       <div class="cityName"><span>Gujrawala</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/gujrat.png">
+       <div class="cityName"><span>Gujrat</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/hyderabad.png">
+       <div class="cityName"><span>Hyderabad</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/jehlum.png">
+       <div class="cityName"><span>Jehlum</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/Kamoke.png">
+       <div class="cityName"><span>Kamoke</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/Larkhana.png">
+       <div class="cityName"><span>Larkhana</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/mangala.png">
+       <div class="cityName"><span>Mangala</span></div> 
+    </div>
+
+    <div class="city">
+        <img  class="cityImg"src="images/mardan.png">
+       <div class="cityName"><span>Mardan</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/multan.png">
+       <div class="cityName"><span>Multan</span></div> 
+    </div>
+
+    <div class="city">
+        <img  class="cityImg"src="images/murree.png">
+       <div class="cityName"><span>Murree</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/okara.png">
+       <div class="cityName"><span>Okara</span></div> 
+    </div>
+
+
+    <div class="city">
+        <img  class="cityImg"src="images/panoAqil.png">
+       <div class="cityName"><span>Pano Aqil</span></div> 
+    </div>
+
+    <div class="city">
+        <img  class="cityImg"src="images/peshawar.png">
+       <div class="cityName"><span>Peshawar</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/quetta.png">
+       <div class="cityName"><span>Quetta</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/rahimYarKhan.png">
+       <div class="cityName"><span>RYK</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/sadiqabad.png">
+       <div class="cityName"><span>Sadiqabad</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/sahiwal.png">
+       <div class="cityName"><span>Sahiwal</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/sarghoda.png">
+       <div class="cityName"><span>Sarghoda</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/sheikhpora.png">
+       <div class="cityName"><span>Sheikpora</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/sialkot.png">
+       <div class="cityName"><span>Sialkot</span></div> 
+    </div>
+
+    <div class="city">
+        <img  class="cityImg"src="images/sukkur.png">
+       <div class="cityName"><span>Sukkur</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/wahchantt.png">
+       <div class="cityName"><span>Wah Cantt</span></div> 
+    </div>
+    <div class="city">
+        <img  class="cityImg"src="images/kashmir.png">
+       <div class="cityName"><span>Kashmir</span></div> 
+    </div>
+
+    <div class="city">
+        <img  class="cityImg"src="images/lalamusa.png">
+       <div class="cityName"><span>Lalamusa</span></div> 
+    </div>
+  
+</div>
+<div class="citiHeading">
+    <p style="font-size: 32px;color:#000000;font-weight: 700;margin-left: 5%;">Put us in your pocket</p>
+</div>
+<div class="downloadSection">
+
+    <div class="downloadText">
+        <span style="font-size: 20px;color:#ffffff;font-weight: 700;margin-left: 5%;margin-top:10%;">Download the food and groceries you love</span>
+        <div class="qrCodePlusParagraph">
+            <img  style="height:86px;width:88px;object-fit: cover;"src="images/qrCode.png"/>
+            <p style="width:332px;height: 96px;margin-top:4%">It's all at your fingertips – the restaurants and shops you love. Find the right food and groceries to suit your mood, and make the first bite last. Go ahead, download us.</p>
+
+        </div>
+        <div class="downloadButtonsContainer">
+            <div class="downloadButton">
+                <div class="image">
+                    <img style="width: 40px;height:40px;object-fit: cover;border-radius: 10px;" src="images/apple.png">
+                </div>
+                <div class="text" style="display:flex;flex-direction: column;justify-content: space-around;margin-right:10%">
+                        
+                <span style="font-size:9px;height:10px;margin-top:2%;">Download on the </span>
+                <span style="font-size:12.5px;height:20px;width:60px;">App Store</span>
+                </div>
+               
+            </div>
+            <div class="downloadButton">
+                <div class="image">
+                    <img style="width: 40px;height:40px;object-fit: cover;border-radius: 10px;" src="https://th.bing.com/th/id/OIP.RjHNGfxl-OIpt-j8Sn5QlQHaOM?w=115&h=180&c=7&r=0&o=5&dpr=1.5&pid=1.7">
+                </div>
+                <div class="text" style="display:flex;flex-direction: column;justify-content: space-around;margin-right:10%">
+                        
+                <span style="font-size:9px;height:10px;margin-top:2%;">Get it on </span>
+                <span style="font-size:12.5px;height:20px;width:70px;">Google Play</span>
+                </div>
+               
+            </div>
+            <div class="downloadButton">
+                <div class="image">
+                    <img style="width: 30px;height:30px;object-fit: cover;border-radius: 10px;margin-top:10%;margin-left:5%" src="https://th.bing.com/th/id/R.938e472555675f327927a278b2997d03?rik=dEBpqtEP7RTaEw&pid=ImgRaw&r=0">
+                </div>
+                <div class="text" style="display:flex;flex-direction: column;justify-content: space-around;margin-right:10%">
+                        
+                <span style="font-size:9px;height:10px;margin-top:2%;">Explore it on </span>
+                <span style="font-size:12px;height:20px;width:65px;">App Gallery</span>
+                </div>
+               
+            </div>
+
+        </div>
+        
+    </div>
+    <div class="downloadImageSection">
+        <img  class="downloadImage"src="images/image.png">
+    </div>
+
+   
+
+</div>
+<div class="heading">
+    <h2 style="font-size: 32px;color:#000000">Take your office out of lunch</h2>
+</div>
+<div class="cheif">
+    <img style="height: 100%;width: 100%;object-fit: cover;z-index:-1;"src="images/partner.png">
+</div>
+<div class="business">
+    <div class="textContent">
+        <p style="font-size: 18px;font-weight: 700;">foodpanda for business</p>
+        
+        <p>Order lunch or fuel for work-from-home, late nights in the office, corporate events, client meetings, and much more.</p>
+       
+        
+        <button  style="margin-top:2%;"class="btnFood">Get started</button>
+    </div>
+    
+</div>
+<div class="questionsSec">
+    <p style="font-size: 32px;color:#333333;font-weight: 700;margin-top:15%;margin-left:5%">Order food and groceries online from the best restaurants and shops on foodpanda</p>
+<p style="margin-left:5%;margin-right:5%;margin-top:2%;color:#727D73;line-height: 20px;font-weight: 100;">Are you hungry? Did you have a long and stressful day? Interested in getting a cheesy pizza delivered to your office or looking to avoid the weekly shop? Then foodpanda Pakistan is the right destination for you! foodpanda offers you a long and detailed list of the best restaurants and shops near you to help make your every day easier.</p>
+<p style="font-size: 32px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">What's new?</p>
+<ul style="margin-left:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;" >
+   <li>✓ Wide variety of restaurants and shops, an abundance of cuisines & products.</li> 
+   <li>✓ High quality delivery service.</li>
+   <li>✓ Live chat feature to give App users instant help when they need it.</li>
+   <li>  ✓ NEW: foodpanda grocery delivery! Discover the best shops, pharmacies, bakeries and more near you.</li>
+</ul>
+<br/>
+<hr/>
+<p style="font-size: 32px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">Frequently Asked Questions</p>
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">How can I get foodpanda delivery?</p>
+<p style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">To get foodpanda delivery, simply locate the restaurants and shops near you by typing in your address, browse through a variety of restaurants and cuisines, check menus and prices, choose your dishes and add them to the basket. Now you only need to checkout and make the payment. Soon your delicious food will arrive at your doorstep!</p>
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">Which takeout restaurants open now near me?</p>
+<p style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">You can check which takeout restaurants are open now near you by simply typing your address in the location bar on foodpanda and pressing search. You will see all the available restaurants and shops that deliver to your area.</p>
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">Does foodpanda deliver 24 hours?</p>
+<p  style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">Yes, foodpanda in Pakistan delivers 24 hours. However, many restaurants may be unavailable for a late-night delivery. Please check which places in Pakistan deliver to you within 24 hours by using your address. You can also order groceries 24 hours a day via pandamart.</p>
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">Can you pay cash for foodpanda?</p>
+<p  style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">Yes, you can pay cash on delivery for foodpanda in Pakistan.</p>
+
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">How can I pay foodpanda online?</p>
+<p  style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">You can pay online while ordering at foodpanda Pakistan by using a credit or debit card or PayPal.</p>
+
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">Can I order foodpanda for someone else?</p>
+<p  style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">Yes, foodpanda Pakistan allows you to place an order for someone else. During checkout, just update the name and delivery address of the person you're ordering for. Please keep in mind that if the delivery details are not correct and the order cannot be delivered, we won't be able to process a refund.</p>
+
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">How much does foodpanda charge for delivery?</p>
+<p  style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">Delivery fee charged by foodpanda in Pakistan depends on many operational factors, most of all - location and the restaurant you are ordering from. You can always check the delivery fee while forming your order. Besides, you can filter the restaurants by clicking on the "Free Delivery" icon at the top of your restaurant listing.</p>
+
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">What restaurants let you order online?</p>
+<p  style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">There are hundreds of restaurants on foodpanda Pakistan that let you order online. For example, KFC, McDonald's, Pizza Hut, OPTP, Hardee's, Domino's, Kababjees and many-many more! In order to check all the restaurants near you that deliver, just type in your address and discover all the available places.</p>
+
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">Does foodpanda have minimum order?</p>
+<p  style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">Yes, many restaurants have a minimum order. The minimum order value depends on the restaurant you order from and is indicated during your ordering process.</p>
+
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">What is the difference between delivery and Pick-Up?</p>
+<p  style="margin-left:5%;margin-right:5%;color:#727D73;list-style-type: none;margin-top:2%;font-weight: 100;">If you choose delivery, a foodpanda rider will collect your order from the restaurant and take it to your chosen delivery address. If you choose Pick-Up, you can takeaway your food directly from the restaurant for extra savings – and to jump to the front of the queue. Pick-Up orders are available for restaurants only.</p>
+<p style="font-size: 18px;color:#333333;font-weight: 700;margin-top:2%;margin-left:5%">Order food and groceries online with foodpanda now and enjoy a great dining experience!</p>
+
+</div>
+
+<hr/>
+<footer>
+   <p>©foodpanda </p>
+   <ul>
+    <li><a href="#">Press</a></li>
+    <li><a href="#">Areas delivered in Lahore</a></li>
+    <li><a href="#">Help Center</a></li>
+    <li><a href="#">Refunds with pandapay</a></li>
+    <li><a href="#">pandapay Terms and Conditions</a></li>
+    <li><a href="#">Terms and Conditions</a></li>
+    <li><a href="#">Privacy policy</a></li>
+    <li><a href="#">Security</a></li>
+    <li><a href="#">Download foodpanda Apps</a></li>
+   
+    <li><a href="#">Areas delivered in Karachi</a></li>
+</ul>
+<ul>
+    <li><a href="#">Careers</a></li>
+    <li><a href="#">Suggest a Restaurant</a></li>
+    <li><a href="#">Human rights policy</a></li>
+    <li><a href="#">Corporate Customer</a></li>
+    <li><a href="#">Cashback Terms and Conditions</a></li>
+    <li><a href="#">All cuisines</a></li>
+    <li><a href="#">foodpanda Magazine</a></li>
+    <li><a href="#">Partner with Us</a></li>
+    <li><a href="#">pandago - Request a Rider</a></li>
+    <li><a href="#">foodpanda Vouchers & Coupons</a></li>
+</ul>
+<ul>
+    <li><a href="#">All cities</a></li>
+    <li><a href="#">Update on COVID-19 in Pakistan</a></li>
+    <li><a href="#">pandamart Grocery Delivery</a></li>
+    <li><a href="#">pandapro - Monthly Subscription Programme</a></li>
+    <li><a href="#">foodpanda Home Chef</a></li>
+    <li><a href="#">Become an Affiliate</a></li>
+    <li><a href="#">Ramzan deals</a></li>
+ 
+    <li><a href="#">Areas delivered in Gujranwala</a></li>
+    <li><a href="#">Areas delivered in Islamabad</a></li>
+    <li><a href="#">Areas delivered in Peshawar</a></li>
+</ul>
+
+</footer>
+<hr/>
+<div class="foooterNext">
+    <img style="width: 150px;" src="images/logo.png" alt="logo" >
+<div class="vertical-line"></div>
+<img style="width: 150px;" src="images/delivery.png" alt="logo" >
+</div>
+
+  
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    window.onload = function() {
+      const username = localStorage.getItem("username");
+      if (username) {
+        document.getElementById("displayUsername").innerText = username;
+      } else {
+        document.getElementById("displayUsername").innerText = "Guest";
+      }
+    };
+    function handleLogout() {
+    // Clear the stored username
+    localStorage.removeItem("username");
+
+    // Redirect back to login or landing page
+    window.location.href = "index.html"; // Change this to your actual login or main page
+  }
+  </script>
+  
+
+</body>
+</html>
